@@ -172,6 +172,8 @@ from the image on every restart, so an in-container edit does not survive. The i
 locally at the same tag; the pristine vendor image is kept as
 `2af0a32d/amd64-addon-batmon:2.20-orig`.
 
+**Update 2026-11-30:** the add-on is now upstream 2.36, which contains both fixes (#391); the local patch is obsolete.
+
 **An add-on update silently reverts this patch.** 2.20 was latest with `update_available=false`
 on 2026-09-16. If these symptoms return after a version bump, that is the first thing to check.
 Upstream: https://github.com/fl4p/batmon-ha
